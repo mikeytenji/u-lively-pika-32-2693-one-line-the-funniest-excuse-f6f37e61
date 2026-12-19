@@ -8,11 +8,11 @@
 
 ## LateLegend
 
-LateLegend is a pocket excuse machine for mornings that went sideways. You pick what actually ruined your commute — a crawling bus, a dead car, heroic traffic — choose a tone from sheepish to absurd, and the app hands you one polished line ready to paste into chat, email, or standup. The sample line in this entry blames a bus so slow its passengers formed a book club, and the narrator could not leave before the twist: specific, visual, and just self-aware enough that a manager repeats it at lunch instead of filing it away.
+LateLegend: walk in late, leave forgiven. One tap turns traffic, trains, and chaos into a boss-ready excuse your manager laughs at instead of logging. Pick from 2,000+ lines by disaster and tone — sheepish, bold, absurd — run it through the boss-safe filter (funny, never fired), and copy it into chat, email, or standup; the app never repeats a line. The sample in this entry sends a bus driver on a shortcut through a wedding, leaving the narrator in the photos and legally a cousin: a specific little scene with the punch word last, absurd enough to forgive and safe enough to say out loud.
 
 ## How main.ts vets the entry
 
-Before anything is written, `main.ts` checks the assembled text end to end: total length between 1 and 500 characters, exactly five lines, the first line opening with LateLegend and the last with Download, exactly three feature lines starting with "- " in the middle, the quoted sample excuse staying within 160 characters, no control characters, no double spaces, and no stray spaces at the edges of any line. If any check fails, the script throws and writes nothing.
+Before anything is written, `main.ts` checks the assembled text end to end: total length between 1 and 500 characters, exactly six lines, the first line opening with LateLegend and the last with Download, exactly three feature lines starting with "- " as lines three to five, the quoted sample excuse on the second line staying within 160 characters, no control characters, no double spaces, and no stray spaces at the edges of any line. If any check fails, the script throws and writes nothing.
 
 ## Run it
 
